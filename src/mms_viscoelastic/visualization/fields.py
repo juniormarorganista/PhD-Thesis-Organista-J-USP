@@ -50,10 +50,10 @@ def plot_scalar_field(
 
     array = _validate_component_array(grid, values)
     extent = (
-        float(grid.x.min()),
-        float(grid.x.max()),
-        float(grid.y.min()),
-        float(grid.y.max()),
+        float(np.min(grid.x)),
+        float(np.max(grid.x)),
+        float(np.min(grid.y)),
+        float(np.max(grid.y)),
     )
 
     fig, ax = plt.subplots(figsize=(6.0, 4.8), constrained_layout=True)
@@ -105,10 +105,10 @@ def plot_case12_panel(
     axes_array = axes.ravel()
 
     extent = [
-        float(grid.x.min()),
-        float(grid.x.max()),
-        float(grid.y.min()),
-        float(grid.y.max()),
+        float(np.min(grid.x)),
+        float(np.max(grid.x)),
+        float(np.min(grid.y)),
+        float(np.max(grid.y)),
     ]
 
     for ax, name in zip(axes_array, selected, strict=False):
