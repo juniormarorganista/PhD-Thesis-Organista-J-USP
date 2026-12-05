@@ -6,6 +6,11 @@ verifies high-order computational methods for incompressible viscoelastic flows
 using the **Method of Manufactured Solutions (MMS)** - a rigorous technique for
 confirming that a numerical solver achieves its theoretical order of accuracy.
 
+The verification study is published, open access, in the *International
+Journal for Numerical Methods in Fluids* (2026):
+[doi:10.1002/fld.70096](https://doi.org/10.1002/fld.70096). See
+[Citation](#citation).
+
 ---
 
 ## Table of contents
@@ -544,8 +549,33 @@ error estimators in future work, but that is outside the scope of this thesis.
 
 ## Citation
 
-If this repository supports your research, please cite both the doctoral thesis
-and this repository:
+If this repository supports your research, please cite the published article,
+and also the doctoral thesis and this repository where relevant.
+
+Published article (open access, CC BY):
+
+```text
+Organista, J., Souza, L. F., Fernandes, C., Costa, W. L., da Silva, A. T. G.,
+and Castelo, A. (2026). Verification of an Incompressible Viscoelastic Flow
+Solver Using the Method of Manufactured Solutions for Oldroyd-B and Giesekus
+Constitutive Models. International Journal for Numerical Methods in Fluids.
+https://doi.org/10.1002/fld.70096
+```
+
+```bibtex
+@article{Organista2026MMS,
+  author  = {Organista, Juniormar and Souza, Leandro F. and Fernandes, C{\'e}lio
+             and Costa, Welton L. and da Silva, Aquisson T. G. and Castelo, Antonio},
+  title   = {Verification of an Incompressible Viscoelastic Flow Solver Using the
+             Method of Manufactured Solutions for {Oldroyd-B} and {Giesekus}
+             Constitutive Models},
+  journal = {International Journal for Numerical Methods in Fluids},
+  year    = {2026},
+  doi     = {10.1002/fld.70096}
+}
+```
+
+Doctoral thesis:
 
 ```text
 Organista, J. Numerical verification of high-order solvers for incompressible
@@ -555,7 +585,7 @@ Doctoral thesis, University of São Paulo (USP).
 
 Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff), which
 GitHub surfaces through the "Cite this repository" button on the repository
-home page.
+home page. Its preferred citation is the published article.
 
 ---
 
