@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the thesis and this software repository."
+message: "If you use this repository, please cite the published article below, and also the thesis and this software repository where relevant."
 title: "Verification of High-Order Viscoelastic Flow Solvers Using Manufactured Solutions"
 authors:
   - family-names: "Organista"
@@ -16,3 +16,23 @@ keywords:
 license: "MIT"
 
 repository-code: "https://github.com/juniormarorganista/PhD-Thesis-Organista-J-USP"
+preferred-citation:
+  type: article
+  title: "Verification of an Incompressible Viscoelastic Flow Solver Using the Method of Manufactured Solutions for Oldroyd-B and Giesekus Constitutive Models"
+  authors:
+    - family-names: "Organista"
+      given-names: "Juniormar"
+    - family-names: "Souza"
+      given-names: "Leandro F."
+    - family-names: "Fernandes"
+      given-names: "Célio"
+    - family-names: "Costa"
+      given-names: "Welton L."
+    - family-names: "da Silva"
+      given-names: "Aquisson T. G."
+    - family-names: "Castelo"
+      given-names: "Antonio"
+  journal: "International Journal for Numerical Methods in Fluids"
+  year: 2026
+  doi: "10.1002/fld.70096"
+  url: "https://doi.org/10.1002/fld.70096"
